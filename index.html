@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSPACE.V1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>DSpace</h1>
+        <button id="toggleBtn">Dark mode</button>
+    </nav>
+
+    <main>
+        <div id="leftPart">
+            <div id="welcomeScreen">
+                <h1>Welcome</h1>
+                <div id="RealTimeCLock">
+                    00:00:00
+                </div>
+            </div>
+            <!-- <hr> -->
+            <div id="addProject">
+                <h2>Add your project idea</h2>
+                <input type="text" name="ProjectTitle" id="projectTitle" placeholder="Project title">
+                <input type="submit" value="add your idea" id="submit">
+                <div id="projectIdeasRender"></div>
+                <div id="addProjectsNotes" class="hidden">
+                    <textarea name="projectNotes" id="projectNotes" placeholder="Add notes"></textarea>
+                </div>
+            </div>
+            <div id="TODOList">
+                <input type="text" name="todoList" id="todoListInput" placeholder="add your items" />
+                <div id="items"></div>
+            </div>
+        </div>
+        <!-- <hr> -->
+        <div id="rightSection">
+            <div id="pomodoroTimer">
+                <h2>Pomodoro Timer</h2>
+                <div id="pomodoroSettings">
+                    <h3>Break (minutes)</h3>
+                    <input type="number" id="PomodoroBreak" value="5" min="1">
+                    <h3>Work time (minutes)</h3>
+                    <input type="number" id="PomodoroWork" value="25" min="1">
+                    <button id="submitPOM">Save settings</button>
+                </div>
+                <div id="pomodoroEL"></div>
+            </div>
+        <hr>
+        </div>
+    </main>
+    <footer>
+        <h3>dspace</h3>
+        <a href="https://github.com/usefadel" target="_blank">my github</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

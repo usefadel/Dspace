@@ -1,0 +1,299 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeee9;
+    color: #30332e;
+    font-family: Arial, sans-serif;
+}
+
+.hidden{
+    display: none !important;
+}
+
+/* Header */
+
+nav {
+    height: 65px;
+    padding: 0 6%;
+    background: #fafaf7;
+    border-bottom: 1px solid #d5d5cd;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+nav button {
+    background: #e9ebe4;
+    border: 1px solid #c9cdc1;
+    color: #30332e;
+    padding: 8px 13px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Main */
+
+main {
+    width: 88%;
+    max-width: 1150px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: 58% 38%;
+    justify-content: space-between;
+    min-height: 70vh;
+}
+
+/* Left side */
+
+#leftPart {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* Welcome */
+
+#welcomeScreen {
+    padding: 20px 0 30px;
+    border-bottom: 1px solid #d0d0c7;
+}
+
+#welcomeScreen h1 {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#RealTimeCLock {
+    color: #777c70;
+    font-size: 21px;
+}
+
+/* Project */
+
+#addProject {
+    background: #fafaf7;
+    border: 1px solid #d5d5cd;
+    padding: 22px;
+}
+
+#addProject h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 12px;
+
+    background: #fff;
+    border: 1px solid #d4d4cc;
+    border-radius: 2px;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #30332e;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #71816a;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #999b93;
+}
+
+#submit {
+    width: auto;
+    background: #63765b;
+    border: 1px solid #63765b;
+    color: white;
+    padding: 10px 17px;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background: #52664b;
+}
+
+#addProjectsNotes textarea {
+    min-height: 110px;
+    resize: vertical;
+    margin-top: 3px;
+}
+
+/* Right side */
+
+#rightSection {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Pomodoro */
+
+#pomodoroTimer {
+    background: #fafaf7;
+    border: 1px solid #d5d5cd;
+    padding: 22px;
+}
+
+#pomodoroTimer h2 {
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin-bottom: 22px;
+}
+
+#pomodoroSettings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+}
+
+#pomodoroSettings h3 {
+    font-size: 13px;
+    font-weight: normal;
+    color: #666b60;
+}
+
+#pomodoroSettings p {
+    grid-column: 1 / -1;
+    font-size: 11px;
+    color: #92948b;
+    margin-top: 5px;
+}
+
+#submitPOM{
+    width: auto;
+    background: #63765b;
+    border: 1px solid #63765b;
+    color: white;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+/* Todo */
+
+#TODOList {
+    background: #fafaf7;
+    border: 1px solid #d5d5cd;
+    padding: 22px;
+}
+
+#TODOList input {
+    margin-bottom: 15px;
+}
+
+#items ol {
+    padding-left: 25px;
+}
+
+#items li {
+    padding: 11px 4px;
+    font-size: 13px;
+    border-bottom: 1px solid #e5e5de;
+    color: #55594f;
+}
+
+#items li:last-child {
+    border-bottom: none;
+}
+
+/* Footer */
+
+footer {
+    background: #fafaf7;
+    border-top: 1px solid #d5d5cd;
+    padding: 18px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h3 {
+    font-size: 14px;
+    text-transform: lowercase;
+}
+
+footer a {
+    color: #63765b;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+    main {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin: 25px auto;
+    }
+
+    #rightSection {
+        gap: 20px;
+    }
+
+    #welcomeScreen h1 {
+        font-size: 29px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    nav {
+        padding: 0 5%;
+    }
+
+    #pomodoroSettings {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 16px 5%;
+    }
+}
+
+#items li button {
+    padding: 5px 9px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #444;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+#items li button:hover {
+    background: #eee;
+}
+
+#items li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
